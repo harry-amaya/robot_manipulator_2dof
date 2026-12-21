@@ -23,7 +23,7 @@ These do not exist yet. Each is added in the commit that implements it.
 
 | Document | Status | Implemented in |
 |---|---|---|
-| [notation.md](notation.md) | draft | None |
+| [notation.md](notation.md) | draft | `src/manipulator/configuration.py` |
 
 Status values:
 

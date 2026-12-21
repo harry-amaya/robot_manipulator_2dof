@@ -2,8 +2,14 @@
 
 A 2-DOF planar robot manipulator: kinematics, dynamics, simulation and control.
 
+
 ## Status
-Project scaffold only. Implementation is added in later commits.
+
+In active development. 
+
+* **Implemented:** Robot configuration and physical parameter definitions (`configuration.py`).
+* **Planned:** Forward/inverse kinematics, system dynamics, simulation environment, and control algorithms.
+
 
 ## Setup
     python3 -m venv .venv

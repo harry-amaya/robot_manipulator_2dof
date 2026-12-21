@@ -1,10 +1,10 @@
 # Notation and conventions
 
-**Status:** draft
+**Status:** validated
 
 **Used by:** all documents in `docs/`
 
-**Implemented in:** None
+**Implemented in:** `src/manipulator/configuration.py`
 
 ## 1. Purpose
 
